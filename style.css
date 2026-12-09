@@ -95,8 +95,8 @@ header {
 }
 
 .glavna-slika {
-    width: 760px;
-    height: 600px;
+    width: 100%;
+    height: auto;
     border-radius: 8px;
     border: 3px solid #6C8069;
 }
@@ -242,4 +242,17 @@ footer {
 .glavni-deo {
     width: 75%;
 }
+}
+@media only screen and (max-width: 767px) {
+    .menu, .glavni-deo {
+        width: 100%;
+        float: none;
+    }
+    .tabela-cenovnik {
+        width: 100%;
+        font-size: 13px;
+    }
+    .tabela-cenovnik th, .tabela-cenovnik td {
+        padding: 6px 4px;
+    }
 }
