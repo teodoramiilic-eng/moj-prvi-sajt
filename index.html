@@ -1,41 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Početna stranica</title>
-    <link rel="icon" href="resursi/favicon.ico" type="image/x-icon">
+    <title>Početna</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body >
- <header class="zaglavlje">
-<div class="logo">
-  <img src="resursi/FRESH CORNER logo.png" alt="Logo" width="150" height="75"> 
-</div>
-<nav class="meni">
-  <ul>
-    <li><a href="../index.html">Početna</a></li>
-    <li><a href="stranice/cenovnik.html" target="_blank">Cenovnik</a></li>
-    <li><a href="stranice/ponuda.html" target="_blank">Ponuda</a></li>
-    <li><a href="stranice/kontakt.html" target="_blank">Kontakt</a></li>
-    <li><a href="stranice/zaposlenje.html" target="_blank">Zaposlenje</a></li>
-  </ul>
-<br>
-</nav>
-</header>
-<main>
-  <h1>Dobrodošli u Fresh Corner Pekaru!</h1> <hr width="70%"> <br>
-    <img src="slike/slika za početnu.png" width="800" height="500" alt="Slika pekare" class="pocetnaSlika">
-  <hr width="70%">
- <p>
-Naša pekara je mesto gde se svakog dana pripremaju sveži i kvalitetni proizvodi po tradicionalnim receptima. Kod nas možete pronaći raznovrsno pecivo, hleb i slatke i slane specijalitete. Naš cilj je da vam pružimo ukus domaće pekare i uvek sveže proizvode.
-</p>
- <p>Za više informacija o našim proizvodima i uslugama, <a href="stranice/kontakt.html">kontaktirajte nas</a> ili posetite našu pekaru.</p>  
- <p>Takođe, možete da pogledate našu <a href="stranice/ponuda.html">ponudu</a>, kao i da popunite <a href="stranice/zaposlenje.html">formu za zaposlenje</a> ukoliko ste zainteresovani za rad u našoj pekari.</p>
-</main>
+<body>
+
+    <header>
+        <img src="resursi/FRESH CORNER logo.png" alt="Logo" width="150" height="75" class="logo">
+        <h1>Fresh Corner Pekara</h1>
+    </header>
+
+    <div class="row">
+        <div class="col-3 col-s-3 menu">
+            <ul>
+                <li><a href="index.html" class="aktivno">Početna</a></li>
+                <li><a href="stranice/cenovnik.html" target="_blank">Cenovnik</a></li>
+                <li><a href="stranice/ponuda.html" target="_blank">Ponuda</a></li>
+                <li><a href="stranice/kontakt.html" target="_blank">Kontakt</a></li>
+                <li><a href="stranice/zaposlenje.html" target="_blank">Zaposlenje</a></li>
+            </ul>
+        </div>
+    
+        <div class="col-6 col-s-9 glavni-deo">
+            <h1>Dobrodošli u Fresh Corner Pekaru!</h1>
+            <hr>
+            <img src="slike/slika za početnu.png" alt="Slika pekare" class="glavna-slika">
+            <hr>
+            <p>
+                Naša pekara je mesto gde se svakog dana pripremaju sveži i kvalitetni proizvodi po tradicionalnim receptima.
+            </p>
+            <p>
+                Za više informacija o našim proizvodima i uslugama, <a href="stranice/kontakt.html">kontaktirajte nas</a>.
+            </p>
+            <p>
+                Takođe, možete da pogledate našu <a href="stranice/ponuda.html">ponudu</a>, kao i da popunite <a href="stranice/zaposlenje.html">prijavu za zaposlenje</a>.
+            </p>
+        </div>
+
+        
+        <div class="col-3 col-s-12">
+            <div class="aside">
+                <h2>Radno vreme</h2>
+                <p>Ponedeljak - Subota: 06:00 - 22:00</p>
+                <h2>Specijalitet dana</h2>
+                <p>Sveže domaće pite i integralni hleb iz furune.</p>
+                <h2>Lokacija</h2>
+                <p>Posetite nas u centru grada i uživajte u mirisu svežeg peciva.</p>
+            </div>
+        </div>
+    </div>
+
 <footer>
-    <hr width="70%">
     <p>&copy; 2026 Fresh Corner Pekara.</p>
 </footer>
+
 </body>
 </html>
