@@ -1,154 +1,108 @@
-<!DOCTYPE html>
-<html lang="en">
+  <!DOCTYPE html>
+<html lang="sr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cenovnik</title>
-    <link rel="icon" href="../resursi/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-     <header>
-    <img src="../resursi/FRESH CORNER logo.png" alt="Logo" width="150">
-    <nav>
-  <ul>
-    <li><a href="../index.html">Početna</a></li>
-    <li><a href="cenovnik.html">Cenovnik</a></li>
-    <li><a href="ponuda.html">Ponuda</a></li>
-    <li><a href="kontakt.html">Kontakt</a></li>
-    <li><a href="zaposlenje.html">Zaposlenje</a></li>
-  </ul>
-</nav>
-     <br> 
-        <hr width="80%">
-</header>
-<main>
-    
-    <h1>Cenovnik</h1>
-    <br>
-   <table border="1" cellspacing="0" cellpading="10"> 
-    <tr> <td> 
-    <table border="1" cellspacing="0" cellpadding="10"> 
-        <tr>
-            <th>Proizvod</th>
-            <th>Cena (RSD)</th>
-        </tr>
-        <tr>
-            <td>Hleb</td>
-            <td>100</td>
-        </tr>
-        <tr>
-            <td>Pereca</td>
-            <td>50</td>
-        </tr>
-        <tr>
-            <td>Kifla</td>
-            <td>30</td>
-        </tr>
-        <tr>
-            <td>Pita sa jabukom</td>
-            <td>120</td>
-        </tr>
-        <tr>
-            <td>Pita sa sirom</td>
-            <td>120</td>
-        </tr>
-        <tr>
-            <td>Pita sa krompirom</td>
-            <td>120</td>
-        </tr>
-        <tr>
-            <td>Pita sa mesom</td>
-            <td>120</td>
-        </tr>
-        <tr>
-            <td>Pita sa višnjama</td>
-            <td>120</td>
-        </tr>
-        <tr>
-            <td>Burek</td>
-            <td>150</td>
-        </tr>
-        <tr>
-            <td>Rol viršla</td>
-            <td>100</td>
-        </tr>
-        <tr>
-            <td>Rol šunka</td>
-            <td>100</td>
-        </tr>
-        <tr>
-            <td>Štrudla sa makom</td>
-            <td>120</td>
-        </tr>
-        <tr>
-            <td>Mekika</td>
-            <td>90</td>
-        </tr>
-         <tr>
-            <td>Parče pizze</td>
-            <td>110</td>
-        </tr>
-         <tr>
-            <td>Žužu - kg</td>
-            <td>350</td>
-        </tr>
-         <tr>
-            <td>Proja</td>
-            <td>90</td>
-        </tr>
-         <tr>
-            <td>Mekika</td>
-            <td>90</td>
-        </tr>
-         <tr>
-            <td>Lisnato testo sa jabukom</td>
-            <td>110</td>
-        </tr>
-         <tr>
-            <td>Integralna kifla</td>
-            <td>50</td>
-        </tr>
-        <tr>
-                <td>Integralni hleb</td>
-                <td>120</td>
-        </tr>
-        <tr>
-                <td>Lisnato testo sa sirom</td>
-                <td>110</td>
-        </tr>
-        <tr>
-                <td>Lisnato testo sa krompirom</td>
-                <td>110</td>
-        </tr>
-        <tr>
-                <td>Lisnato testo sa mesom</td>
-                <td>110</td>
-        </tr>
-        <tr>
-                <td>Kroasan sa kremom</td>
-                <td>110</td>
-        </tr>
-        <tr>
-            <td>Burek pizza</td>
-            <td>190</td>
-        </tr>
-         <tr>
-            <td>Baget</td>
-            <td>90</td>
-        </tr>
-        <tr>
-                <td>Lisnato testo sa višnjama</td>
-                <td>110</td>
-        </tr>
-    </table></td>
-     <td>  <img src="../slike/prodaja.png" alt="Cenovnik" width="800" height="1125"> </td></tr>
-    </table>
-    <h3>Kada su u pitanju praznici, cene se mogu sniziti čak na 20%!</h3>
-   
-</main>
-   <footer>
-    <br><hr width="70%">
-    <p>&copy; 2026 Fresh Corner Pekara.</p>
-</footer>
+
+    <header>
+        <img src="../resursi/FRESH CORNER logo.png" alt="Logo" width="150" height="75" class="logo">
+        <h1>Fresh Corner Pekara</h1>
+    </header>
+
+    <div class="row">
+       
+        <div class="col-3 col-s-3 menu">
+            <ul>
+                <li><a href="../index.html">Početna</a></li>
+                <li><a href="cenovnik.html" class="aktivno">Cenovnik</a></li>
+                <li><a href="ponuda.html">Ponuda</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="zaposlenje.html">Zaposlenje</a></li>
+            </ul>
+        </div>
+
+        <div class="col-6 col-s-9 glavni-deo">
+            <h1>Cenovnik naših proizvoda</h1>
+            <hr>
+            <p>Svi proizvodi se pripremaju svakog jutra od svežih i domaćih sastojaka.</p>
+
+            <table class="tabela-cenovnik">
+                    <tr>
+                        <th>Proizvod</th>
+                        <th>Kategorija</th>
+                        <th>Težina / Količina</th>
+                        <th>Cena</th>
+                    </tr>
+                    <tr>
+                        <td>Domaći beli hleb</td>
+                        <td>Hlebovi</td>
+                        <td>500 g</td>
+                        <td>120 RSD</td>
+                    </tr>
+                    <tr>
+                        <td>Doručak</td>
+                        <td>Hlebovi</td>
+                        <td>500 g</td>
+                        <td>120 RSD</td>
+                    </tr>
+                    <tr>
+                        <td>Pita sa sirom</td>
+                        <td>Pite i bureci</td>
+                        <td>250 g</td>
+                        <td>190 RSD</td>
+                    </tr>
+                    <tr>
+                        <td>Kolači</td>
+                        <td>Pite i bureci</td>
+                        <td>250 g</td>
+                        <td>210 RSD</td>
+                    </tr>
+                    <tr>
+                        <td>Pecivo</td>
+                        <td>Lisnato pecivo</td>
+                        <td>120 g</td>
+                        <td>140 RSD</td>
+                    </tr>
+                    <tr>
+                        <td>Pereca</td>
+                        <td>Slano pecivo</td>
+                        <td>100 g</td>
+                        <td>95 RSD</td>
+                    </tr>
+                    <tr>
+                        <td>Kifla sa susamom</td>
+                        <td>Slano pecivo</td>
+                        <td>90 g</td>
+                        <td>60 RSD</td>
+                    </tr>
+                    <tr>
+                        <td>Domaća štrudla sa makom</td>
+                        <td>Slatko pecivo</td>
+                        <td>150 g</td>
+                        <td>150 RSD</td>
+                    </tr>
+            </table>
+        </div>
+
+        <div class="col-3 col-s-12">
+            <div class="aside">
+                <h2>Jutarnja akcija</h2>
+                <p>Uz svaki kupljeni burek od 06:00 do 09:00 časova, jogurt je 50% jeftiniji.</p>
+                <h2>Porudžbine</h2>
+                <p>Za veće količine peciva za proslave pozovite nas dan unapred.</p>
+                <h2>Sveže iz peći</h2>
+                <p>Vruć hleb izlazi na svakih sat vremena.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Fresh Corner Pekara.</p>
+    </footer>
+
 </body>
 </html>

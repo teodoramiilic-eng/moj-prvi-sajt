@@ -5,25 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zaposlenje</title>
     <link rel="icon" href="../resursi/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-      <header>
-    <img src="../resursi/FRESH CORNER logo.png" alt="Logo" width="150">      
-    <nav>
-  <ul>
-    <li><a href="../index.html">Početna</a></li>
-    <li><a href="cenovnik.html">Cenovnik</a></li>
-    <li><a href="ponuda.html">Ponuda</a></li>
-    <li><a href="kontakt.html">Kontakt</a></li>
-    <li><a href="zaposlenje.html">Zaposlenje</a></li>
-  </ul>
-</nav>
-   <br> <hr width="50%">
-</header>
-<main> 
-    <h1>Zaposlenje</h1>
-    <h3>Fresh Corner Pekara je uvek otvorena za nove talente!</h3>
-    <p>Ako imate iskustva u radu sa hranom ili jednostavno želite da budete deo našeg tima, pozivamo vas da popunite našu formu za prijavu.</p>
+    <header>
+    <img src="../resursi/FRESH CORNER logo.png" alt="Logo" width="150" height="75" class="logo"> 
+    <h1>Fresh Corner Pekara</h1>     
+    </header>
+<div class="row">
+        <div class="col-3 col-s-3 menu">
+        <ul>
+            <li><a href="../index.html">Početna</a></li>
+            <li><a href="cenovnik.html">Cenovnik</a></li>
+            <li><a href="ponuda.html">Ponuda</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+            <li><a href="zaposlenje.html" class="aktivno">Zaposlenje</a></li>
+        </ul>
+        </div>
+    <div class="col-6 col-s-9 glavni-deo">
+        <h1>Prijava za zaposlenje</h1>
+        <p>Popunite formu ispod kako biste se prijavili za rad u našoj pekari.</p>
+        <p>Molimo vas da unesete tačne podatke kako bismo mogli da vas kontaktiramo.</p>
+        <br> <hr width="50%">
     <form >
         <label for="ime">Ime:</label><br>
         <input type="text" id="ime" name="ime" required><br><br>
@@ -60,9 +63,20 @@
         <input type="submit" value="Pošalji prijavu">
         <input type="reset" value="Obriši">
     </form>
-</main>
-<footer>
     <hr width="70%">
+    </div>
+    <div class="col-3 col-s-12">
+        <div class="aside">
+            <h2>Radno vreme</h2>
+            <p>Ponedeljak - Subota: 06:00 - 22:00</p>
+            <h2>Specijalitet dana</h2>
+            <p>Sveže domaće pite i integralni hleb iz furune.</p>
+            <h2>Lokacija</h2>
+            <p>Posetite nas u centru grada i uživajte u mirisu svežeg peciva.</p>
+        </div>
+    </div>
+</div>
+<footer>
     <p>&copy; 2026 Fresh Corner Pekara.</p>
 </footer>
 </body>
