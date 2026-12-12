@@ -48,22 +48,22 @@ header {
     padding: 6px 14px;
     border-radius: 8px;
 }
-.menu {
+.meni {
     width: 35%;
     float: left;
 }
 
-.menu ul {
+.meni ul {
     list-style-type: none;
     margin: 0;
     padding: 0;
 }
 
-.menu li {
+.meni li {
     margin-bottom: 8px;
 }
 
-.menu a {
+.meni a {
     display: block;
     padding: 10px;
     background-color: #6C8069; 
@@ -72,18 +72,18 @@ header {
     font-weight: bold;
     border-radius: 6px;
 }
-.menu a:hover {
+.meni a:hover {
     background-color: #DDA679; 
     color: #3E5142;
 }
 
-.menu a.aktivno {
+.meni a.aktivno {
     background-color: #B4733D; 
     color: #F3EFE2;
 }
 
 
-.glavni-deo {
+.glavniDeo {
     background-color: #ffffff;
     border-radius: 8px;
     margin-top: 15px;
@@ -94,13 +94,13 @@ header {
     float: left;
 }
 
-.glavna-slika {
+.glavnaSlika {
     width: 100%;
     height: auto;
     border-radius: 8px;
     border: 3px solid #6C8069;
+    margin-bottom: 15px;
 }
-
 hr {
     border: 0;
     height: 2px;
@@ -109,18 +109,18 @@ hr {
     margin: 15px auto;
 }
 
-.glavni-deo a {
+.glavniDeo a {
     color: #B4733D;
     font-weight: bold;
     text-decoration: none;
 }
 
-.glavni-deo a:hover {
+.glavniDeo a:hover {
     text-decoration: underline;
 }
 
 
-.aside {
+.saStrane {
     background-color: #6C8069; 
     padding: 15px;
     color: #F3EFE2;
@@ -129,7 +129,7 @@ hr {
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
 }
 
-.aside h2 {
+.saStrane h2 {
     color: #DDA679; 
     border-bottom: 1px solid #DDA679;
     padding-bottom: 5px;
@@ -223,39 +223,32 @@ footer {
     border-radius: 8px;
 }
 @media only screen and (min-width: 768px) {
-   .menu {
+   .meni {
     width: 100%;
     float: none;
 }
-.menu ul {
+.meni ul {
     background-color: #6C8069;
     overflow: hidden;
     border-radius: 8px;
 }
-.menu li {
+.meni li {
     float: left;
     margin-bottom: 0;
     border-right: 1px solid #3e5142;
 
 }
-.menu a {
+.meni a {
     border-radius: 0;
     padding: 14px 22px;
 }
-.glavni-deo {
+.glavniDeo {
     width: 75%;
 }
 }
-@media only screen and (max-width: 767px) {
-    .menu, .glavni-deo {
-        width: 100%;
-        float: none;
-    }
-    .tabela-cenovnik {
-        width: 100%;
-        font-size: 13px;
-    }
-    .tabela-cenovnik th, .tabela-cenovnik td {
-        padding: 6px 4px;
-    }
+@media only screen and (min-width: 768px){
+    .glavnaSlika {
+        width: 700px;
+        height: auto;
+}
 }
